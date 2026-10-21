@@ -1,8 +1,10 @@
 *{
     opacity: 0;
+    background-color: black;
 }
 *:hover{
     opacity: 1;
+    background-color: white;
 }
 
 .header{
