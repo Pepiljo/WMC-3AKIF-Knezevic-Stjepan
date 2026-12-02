@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formular</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <form action="/anmeldung" method="post" class="anmeldung">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for ="kurse">Kurse:</label>
+        <select id="kurse" name="kurse" required>
+            <option value="">--Bitte wählen Sie einen Kurs aus--</option>
+            <option value="robotik">Robotik</option>
+            <option value="fotografie">Fotografie</option>
+        </select><br><br>
+
+        <input type="submit" id="submit" value="Submit">
+    
+</body>
+</html>

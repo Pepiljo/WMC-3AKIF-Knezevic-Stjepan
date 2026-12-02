@@ -1,0 +1,7 @@
+.anmeldung #email:focus {
+    background-color: lightyellow;
+}
+.anmeldung .submit{
+    font: size 1.5rem;
+    padding: 0.5em;
+}
